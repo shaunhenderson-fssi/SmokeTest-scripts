@@ -1,0 +1,31 @@
+﻿;Item over limit, assumes already logged in
+//in DBView, this is Items.A10 and in code this is Attrib10 
+//(look for CheckItemBarcodeLimitOnScan and LogicCheckManualQtyValid)
+
+Alias ScanField 90 674
+Alias dialog 506 366 ;this is the dialog that pops up in the middle of POS
+
+Assert color 86 16 #000091 ;ensures someone is logged in
+
+;item 1
+MouseClick ScanField
+TypeText 9400553438786 ;gingernuts
+PressKey Enter
+Sleep 5000
+
+;item 2
+MouseClick ScanField
+TypeText 9400553438786 ;gingernuts
+PressKey Enter
+Sleep 5000
+
+;item 3, should not be allowed
+MouseClick ScanField
+TypeText 9400553438786 ;gingernuts
+PressKey Enter
+Sleep 5000
+
+assert memo dialog "Only 2 items are permitted per sale."
+ClickButton formDlg OK
+
+Load "Pay with cash"

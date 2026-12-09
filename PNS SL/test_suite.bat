@@ -1,7 +1,7 @@
 @echo off
 setlocal
 
-set "CLICKER=C:\Develop\Clicker\Win32\Release\Clicker.exe"
+set "CLICKER=C:\Develop\Clicker\Win32\Release\SmokeTester.exe"
 set "SCRIPT_DIR=C:\Scripts\PNS SL"
 rem Note there is no end slash
 

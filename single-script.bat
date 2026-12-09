@@ -1,7 +1,7 @@
 @echo off
 setlocal
 
-set "CLICKER=C:\Develop\Clicker\Win32\Release\Clicker.exe"
+set "CLICKER=C:\Develop\Clicker\Win32\Release\SmokeTester.exe"
 
 if "%~1"=="" (
     echo Usage: "%~nx0" "script-name.script" [Debug=true^|false]

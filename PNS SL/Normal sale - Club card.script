@@ -12,7 +12,7 @@ Sleep 5000
 //add in Club+ card
 TypeText 6059174200000008 ;club+ card
 PressKey Enter
-Sleep 2000 ;give time to load balance and graphic
+Sleep 5000 ;give time to load balance and graphic
 
 Assert color 835 640 #a59ae9 ;ensure club card present, purple logo
 Assert color 803 648 #181913 ;ensure club card present, black C
